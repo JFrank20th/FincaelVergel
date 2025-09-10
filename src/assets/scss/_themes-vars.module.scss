@@ -1,0 +1,157 @@
+// paper & background
+$paper: #ffffff;
+
+// primary (inspirado en hojas de café y naturaleza)
+$primaryLight: #e8f5e9;   // Verde muy claro (fondo suave)
+$primaryMain:  #388e3c;   // Verde hoja fuerte (botones, acentos)
+$primaryDark:  #2e7d32;   // Verde profundo (encabezados, hover)
+$primary200:   #a5d6a7;   // Verde medio (resaltados secundarios)
+$primary800:   #1b5e20;   // Verde intenso oscuro (detalles importantes)
+
+// secondary
+$secondaryLight: #d7ccc8;   // Marrón claro (similar a café con leche)
+$secondaryMain:  #6d4c41;   // Marrón intermedio (tostado medio)
+$secondaryDark:  #4e342e;   // Marrón oscuro (café fuerte)
+$secondary200:   #a1887f;   // Marrón suave para resaltar
+$secondary800:   #3e2723;   // Espresso intenso, casi negro
+
+// success Colors
+$successLight: #b9f6ca;
+$success200: #69f0ae;
+$successMain: #00e676;
+$successDark: #00c853;
+
+// error
+$errorLight: #ef9a9a;
+$errorMain: #f44336;
+$errorDark: #c62828;
+
+// orange
+$orangeLight: #fbe9e7;
+$orangeMain: #ffab91;
+$orangeDark: #d84315;
+
+// warning
+$warningLight: #fff8e1;
+$warningMain: #ffe57f;
+$warningDark: #ffc107;
+
+// grey
+$grey50: #f8fafc;
+$grey100: #eef2f6;
+$grey200: #e3e8ef;
+$grey300: #cdd5df;
+$grey500: #697586;
+$grey600: #4b5565;
+$grey700: #364152;
+$grey900: #121926;
+
+// ==============================|| DARK THEME VARIANTS ||============================== //
+
+// paper & background
+$darkBackground: #1a223f; // level 3
+$darkPaper: #111936; // level 4
+
+// dark 800 & 900
+$darkLevel1: #29314f; // level 1
+$darkLevel2: #212946; // level 2
+
+// 🌿 Primary (verde naturaleza en dark mode)
+$darkPrimaryLight: #a5d6a7; // Verde medio claro
+$darkPrimaryMain:  #66bb6a; // Verde hoja
+$darkPrimaryDark:  #388e3c; // Verde fuerte (botones activos)
+$darkPrimary200:   #81c784; // Verde secundario
+$darkPrimary800:   #2e7d32; // Verde profundo (contraste)
+
+// ☕ Secondary (café en dark mode)
+$darkSecondaryLight: #8d6e63; // Marrón claro
+$darkSecondaryMain:  #6d4c41; // Marrón tostado medio
+$darkSecondaryDark:  #4e342e; // Marrón oscuro
+$darkSecondary200:   #a1887f; // Marrón medio (resaltado)
+$darkSecondary800:   #3e2723; // Espresso intenso (textos destacados)
+
+// text variants
+$darkTextTitle: #d7dcec;
+$darkTextPrimary: #bdc8f0;
+$darkTextSecondary: #8492c4;
+
+// ==============================|| JAVASCRIPT ||============================== //
+
+:export {
+  // paper & background
+  paper: $paper;
+
+  // primary
+  primaryLight: $primaryLight;
+  primary200: $primary200;
+  primaryMain: $primaryMain;
+  primaryDark: $primaryDark;
+  primary800: $primary800;
+
+  // secondary
+  secondaryLight: $secondaryLight;
+  secondary200: $secondary200;
+  secondaryMain: $secondaryMain;
+  secondaryDark: $secondaryDark;
+  secondary800: $secondary800;
+
+  // success
+  successLight: $successLight;
+  success200: $success200;
+  successMain: $successMain;
+  successDark: $successDark;
+
+  // error
+  errorLight: $errorLight;
+  errorMain: $errorMain;
+  errorDark: $errorDark;
+
+  // orange
+  orangeLight: $orangeLight;
+  orangeMain: $orangeMain;
+  orangeDark: $orangeDark;
+
+  // warning
+  warningLight: $warningLight;
+  warningMain: $warningMain;
+  warningDark: $warningDark;
+
+  // grey
+  grey50: $grey50;
+  grey100: $grey100;
+  grey200: $grey200;
+  grey300: $grey300;
+  grey500: $grey500;
+  grey600: $grey600;
+  grey700: $grey700;
+  grey900: $grey900;
+
+  // ==============================|| DARK THEME VARIANTS ||============================== //
+
+  // paper & background
+  darkPaper: $darkPaper;
+  darkBackground: $darkBackground;
+
+  // dark 800 & 900
+  darkLevel1: $darkLevel1;
+  darkLevel2: $darkLevel2;
+
+  // text variants
+  darkTextTitle: $darkTextTitle;
+  darkTextPrimary: $darkTextPrimary;
+  darkTextSecondary: $darkTextSecondary;
+
+  // primary dark
+  darkPrimaryLight: $darkPrimaryLight;
+  darkPrimaryMain: $darkPrimaryMain;
+  darkPrimaryDark: $darkPrimaryDark;
+  darkPrimary200: $darkPrimary200;
+  darkPrimary800: $darkPrimary800;
+
+  // secondary dark
+  darkSecondaryLight: $darkSecondaryLight;
+  darkSecondaryMain: $darkSecondaryMain;
+  darkSecondaryDark: $darkSecondaryDark;
+  darkSecondary200: $darkSecondary200;
+  darkSecondary800: $darkSecondary800;
+}
