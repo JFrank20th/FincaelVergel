@@ -31,8 +31,8 @@ const ventas = {
           title: 'Vender',
           type: 'item',
           icon: icons.IconChecks,
-          url: '/ventas/aVender',
-          target: true
+          url: '/ventas/Vender',
+          // target: true
         },
         {
           id: 'clientes',
@@ -40,7 +40,7 @@ const ventas = {
           type: 'item',
           icon: icons.IconUserDollar,
           url: '/ventas/clientes',
-          target: true
+          // target: true
         }
       ]
     }

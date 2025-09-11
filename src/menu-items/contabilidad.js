@@ -30,7 +30,7 @@ const contabilidad = {
           type: 'item',
           icon: icons.IconCoins,
           url: '/contabilidad/costos',
-          target: true
+          // target: true
         },
         {
           id: 'gastos',
@@ -38,7 +38,7 @@ const contabilidad = {
           type: 'item',
           icon: icons.IconCreativeCommonsNc,
           url: '/contabilidad/gastos',
-          target: true
+          // target: true
         },
         {
           id: 'pasivos',
@@ -46,15 +46,15 @@ const contabilidad = {
           type: 'item',
           icon: icons.IconDeviceMobileDollar,
           url: '/contabilidad/pasivos',
-          target: true
+          // target: true
         },
         {
           id: 'balance',
           title: 'Balance',
           type: 'item',
           icon: icons.IconScale,
-          url: '/contabilidad/pasivos',
-          target: true
+          url: '/contabilidad/balance',
+          // target: true
         }
       ]
     }

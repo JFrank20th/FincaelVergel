@@ -32,7 +32,7 @@ const inventario = {
           type: 'item',
           icon: icons.IconCoffee,
           url: '/inventario/productos',
-          target: true
+          // target: true
         },
         {
           id: 'insumos',
@@ -40,7 +40,7 @@ const inventario = {
           type: 'item',
           icon: icons.IconPackages,
           url: '/inventario/insumos',
-          target: true
+          // target: true
         },
         {
           id: 'cultivos',
@@ -48,7 +48,7 @@ const inventario = {
           type: 'item',
           icon: icons.IconPlant,
           url: '/inventario/cultivos',
-          target: true
+          // target: true
         },
         {
           id: 'catergorias',
@@ -56,7 +56,7 @@ const inventario = {
           type: 'item',
           icon: icons.IconCategory,
           url: '/inventario/Categorias',
-          target: true
+          // target: true
         }
       ]
     }

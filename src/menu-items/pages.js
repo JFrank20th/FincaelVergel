@@ -26,14 +26,14 @@ const pages = {
           title: 'login',
           type: 'item',
           url: '/pages/login',
-          target: true
+          // target: true
         },
         {
           id: 'register',
           title: 'register',
           type: 'item',
           url: '/pages/register',
-          target: true
+          // target: true
         }
       ]
     }

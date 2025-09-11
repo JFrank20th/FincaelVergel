@@ -28,7 +28,7 @@ const administracion = {
           type: 'item',
           icon: icons.IconUsers,
           url: '/administracion/usuarios',
-          target: true
+          // target: true
         },
         {
           id: 'roles',
@@ -36,7 +36,7 @@ const administracion = {
           type: 'item',
           icon: icons.IconReplaceUser,
           url: '/administracion/roles',
-          target: true
+          // target: true
         }
       ]
     }
